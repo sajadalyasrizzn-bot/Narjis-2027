@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 26.8.2.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { font-size: 10pt; font-family: "Liberation Mono", monospace; background: transparent }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot; /&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+  &lt;title&gt;<span lang="hi-IN">هدية 2027 لـ نرجس | النسخة الثالثة</span>&lt;/title&gt;
+
+  &lt;!-- Tailwind CSS --&gt;
+  &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+
+  &lt;!-- Google Fonts: Amiri, Aref Ruqaa, Cairo, Cormorant Garamond --&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot; /&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin /&gt;
+  &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&amp;family=Aref+Ruqaa:wght@400;700&amp;family=Cairo:wght@300;400;600;700&amp;family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&amp;display=swap&quot; rel=&quot;stylesheet&quot; /&gt;
+
+  &lt;style&gt;
+    :root {
+      --plum-abyss: #16070d;
+      --plum-velvet: #2e0d1b;
+      --candle-gold: #e9c98b;
+      --candle-amber: #b78d4a;
+      --parchment-soft: #f8f3e8;
+      --ink-plum: #241418;
+      --rose-velvet: #a81c37;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: var(--parchment-soft);
+      font-family: 'Cairo', 'Amiri', sans-serif;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(138, 25, 52, 0.42) 0%, transparent 58%),
+        radial-gradient(ellipse at 18% 72%, rgba(233, 201, 139, 0.12) 0%, transparent 48%),
+        linear-gradient(180deg, #1d0912 0%, #12060b 55%, #090306 100%);
+    }
+
+    .font-ruqaa { font-family: 'Aref Ruqaa', serif; }
+    .font-amiri { font-family: 'Amiri', serif; }
+    .font-cairo { font-family: 'Cairo', sans-serif; }
+    .font-serif-en { font-family: 'Cormorant Garamond', serif; }
+
+    #candle-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .plum-panel {
+      position: relative;
+      background: linear-gradient(160deg, rgba(66, 17, 34, 0.92) 0%, rgba(24, 8, 15, 0.97) 100%);
+      border: 1px solid rgba(233, 201, 139, 0.34);
+      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 238, 199, 0.18);
+    }
+
+    .wax-medallion {
+      width: 148px;
+      height: 148px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 28%, #b82946 0%, #6d1024 64%, #3c0612 100%);
+      border: 2px solid rgba(233, 201, 139, 0.68);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.7), inset 0 0 24px rgba(255, 224, 163, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      animation: medallionDrift 4.6s ease-in-out infinite;
+    }
+
+    @keyframes medallionDrift {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-8px) scale(1.03); }
+    }
+
+    .gold-hairline {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(233, 201, 139, 0.65), transparent);
+    }
+
+    .count-cell {
+      background: rgba(34, 10, 20, 0.85);
+      border: 1px solid rgba(233, 201, 139, 0.34);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .count-num {
+      font-variant-numeric: tabular-nums;
+      text-shadow: 0 0 14px rgba(233, 201, 139, 0.35);
+    }
+
+    @keyframes cellPulse {
+      0% { transform: scale(1); border-color: rgba(233, 201, 139, 0.34); }
+      50% { transform: scale(1.04); border-color: rgba(248, 243, 232, 0.82); }
+      100% { transform: scale(1); border-color: rgba(233, 201, 139, 0.34); }
+    }
+
+    .cell-pulse { animation: cellPulse 0.45s ease; }
+
+    /* Crimson Rose Bloom Stage */
+    .rose-frame {
+      position: relative;
+      background: radial-gradient(circle at 50% 42%, rgba(178, 30, 58, 0.32) 0%, rgba(36, 11, 21, 0.94) 65%, rgba(12, 5, 9, 0.99) 100%);
+      border: 1px solid rgba(233, 201, 139, 0.38);
+      border-radius: 28px;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.8), inset 0 0 42px rgba(233, 201, 139, 0.08);
+      overflow: hidden;
+    }
+
+    .rose-trigger {
+      position: relative;
+      width: 228px;
+      height: 228px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(233, 201, 139, 0.16) 0%, rgba(168, 28, 55, 0.08) 62%, transparent 76%);
+      cursor: pointer;
+      transition: transform 0.35s ease, filter 0.35s ease;
+      filter: drop-shadow(0 16px 34px rgba(145, 20, 46, 0.5));
+    }
+
+    .rose-trigger:hover { transform: scale(1.04); }
+
+    .rose-halo {
+      position: absolute;
+      inset: 14px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 228, 168, 0.35) 0%, rgba(178, 30, 58, 0.16) 56%, transparent 75%);
+      opacity: 0.35;
+      transform: scale(0.84);
+      transition: opacity 0.8s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .petal-outer { transform-origin: 120px 118px; transition: transform 0.95s cubic-bezier(0.22, 1, 0.36, 1); }
+    .petal-mid { transform-origin: 120px 112px; transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.08s; }
+    .petal-core { transform-origin: 120px 104px; transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.14s; }
+    .petal-glow { opacity: 0.16; transition: opacity 0.85s ease 0.18s; }
+
+    .rose-open .rose-halo { opacity: 1; transform: scale(1.26); }
+    .rose-open .petal-glow { opacity: 0.95; }
+    .rose-open .p-left-o { transform: rotate(-28deg) translate(-11px, 4px) scale(1.06); }
+    .rose-open .p-right-o { transform: rotate(28deg) translate(11px, 4px) scale(1.06); }
+    .rose-open .p-bottom-o { transform: translateY(10px) scale(1.08); }
+    .rose-open .p-top-o { transform: translateY(-10px) scale(1.06); }
+    .rose-open .p-left-m { transform: rotate(-18deg) translate(-6px, -2px) scale(1.06); }
+    .rose-open .p-right-m { transform: rotate(18deg) translate(6px, -2px) scale(1.06); }
+    .rose-open .p-center-m { transform: scale(1.09); }
+    .rose-open .petal-core { transform: scale(1.13) translateY(-2px); }
+
+    .rose-particles { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 5; }
+
+    .petal-heart {
+      position: absolute;
+      bottom: 50%;
+      left: 50%;
+      pointer-events: none;
+      animation: petalRise var(--dur, 2.4s) cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes petalRise {
+      0% { opacity: 0; transform: translate(-50%, 0) scale(0.35) rotate(0deg); }
+      18% { opacity: 0.96; }
+      100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--drift, 0px)), calc(-1 * var(--rise, 220px))) scale(var(--scale, 1.15)) rotate(var(--rot, 18deg));
+      }
+    }
+
+    .verse-banner {
+      background: linear-gradient(160deg, rgba(252, 249, 242, 0.97) 0%, rgba(235, 222, 198, 0.95) 100%);
+      color: var(--ink-plum);
+      border: 1px solid rgba(233, 201, 139, 0.72);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+      transform: translateY(12px) scale(0.98);
+      opacity: 0.72;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease;
+    }
+
+    .verse-banner.shown { transform: translateY(0) scale(1); opacity: 1; }
+
+    /* Photo Cards */
+    .frame-card {
+      background: linear-gradient(165deg, rgba(48, 14, 27, 0.94) 0%, rgba(20, 7, 13, 0.97) 100%);
+      border: 1px solid rgba(233, 201, 139, 0.36);
+      border-radius: 20px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65);
+      transition: transform 0.35s ease, border-color 0.35s ease;
+    }
+
+    .frame-card:hover { transform: translateY(-5px); border-color: rgba(233, 201, 139, 0.75); }
+
+    .frame-media {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 35%, rgba(168, 28, 55, 0.3), rgba(16, 6, 11, 0.96));
+    }
+
+    .frame-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+    .frame-card:hover .frame-media img { transform: scale(1.05); }
+
+    /* Soft Parchment Letter */
+    .parchment-card {
+      background: radial-gradient(circle at 50% 10%, #fdfbf6 0%, #f3ece0 72%, #e6dbc8 100%);
+      color: var(--ink-plum);
+      border-radius: 18px;
+      box-shadow: 0 34px 82px rgba(0, 0, 0, 0.78), inset 0 0 0 1px rgba(183, 141, 74, 0.4);
+    }
+
+    .parchment-inner { position: relative; border: 1px solid rgba(152, 118, 63, 0.42); border-radius: 12px; }
+
+    /* Wish, Question &amp; Golden Ring */
+    .answer-btn {
+      background: linear-gradient(160deg, rgba(248, 243, 232, 0.97) 0%, rgba(228, 207, 168, 0.95) 100%);
+      color: var(--ink-plum);
+      border: 1px solid rgba(233, 201, 139, 0.82);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.48);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .answer-btn:hover { transform: translateY(-2px) scale(1.02); }
+
+    .ring-vault {
+      position: relative;
+      background: radial-gradient(circle at 50% 35%, rgba(233, 201, 139, 0.24) 0%, rgba(58, 14, 29, 0.93) 58%, rgba(16, 6, 11, 0.99) 100%);
+      border: 1px solid rgba(233, 201, 139, 0.68);
+      border-radius: 24px;
+      overflow: hidden;
+    }
+
+    @keyframes ringReveal {
+      0% { opacity: 0; transform: translateY(28px) scale(0.75) rotate(-8deg); }
+      65% { opacity: 1; transform: translateY(-8px) scale(1.06) rotate(3deg); }
+      100% { opacity: 1; transform: translateY(0) scale(1) rotate(0deg); }
+    }
+
+    .ring-reveal { animation: ringReveal 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    .ring-spark {
+      position: absolute;
+      bottom: 34%;
+      left: 50%;
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: radial-gradient(circle, #fff9de 0%, #e9c98b 65%, transparent 100%);
+      pointer-events: none;
+      animation: sparkFly var(--dur, 2.1s) ease-out forwards;
+    }
+
+    @keyframes sparkFly {
+      0% { opacity: 0; transform: translate(-50%, 0) scale(0.4); }
+      20% { opacity: 1; }
+      100% { opacity: 0; transform: translate(calc(-50% + var(--sx, 0px)), calc(-1 * var(--sy, 160px))) scale(1.4); }
+    }
+
+    /* Vinyl Showcase */
+    .vinyl-deck {
+      background: radial-gradient(circle at 50% 25%, rgba(138, 25, 52, 0.34) 0%, rgba(26, 9, 17, 0.95) 68%, rgba(11, 4, 8, 0.99) 100%);
+      border: 1px solid rgba(233, 201, 139, 0.36);
+      border-radius: 26px;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.8);
+    }
+
+    .disc-lg {
+      width: 214px;
+      height: 214px;
+      border-radius: 50%;
+      background: repeating-radial-gradient(circle at 50% 50%, #120b0e 0px, #120b0e 2.5px, #2b1921 3.5px, #0f090c 5px);
+      border: 2px solid rgba(233, 201, 139, 0.44);
+      position: relative;
+      cursor: pointer;
+    }
+
+    .disc-label {
+      position: absolute;
+      inset: 50%;
+      width: 88px;
+      height: 88px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #f3dba7 0%, #c99e53 68%, #96702e 100%);
+      border: 1.5px solid rgba(255, 244, 214, 0.75);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #241418;
+    }
+
+    .disc-mini {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 50%, #160c11 0%, #160c11 19%, #e9c98b 20%, #a57b39 32%, #130a0e 34%, #29131c 60%, #10080c 100%);
+      border: 1px solid rgba(233, 201, 139, 0.45);
+      flex-shrink: 0;
+    }
+
+    .disc-spin { animation: discTurn 5s linear infinite; }
+    @keyframes discTurn { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+    .bars-5 { display: inline-flex; align-items: center; gap: 5px; height: 18px; }
+    .bars-5 span { width: 4px; height: 6px; border-radius: 999px; background: linear-gradient(180deg, #f6e1b4, #b78d4a); opacity: 0.45; }
+    .is-playing .bars-5 span { opacity: 1; animation: barBeat 0.9s ease-in-out infinite alternate; }
+    .is-playing .bars-5 span:nth-child(2) { animation-delay: 0.16s; }
+    .is-playing .bars-5 span:nth-child(3) { animation-delay: 0.32s; }
+    .is-playing .bars-5 span:nth-child(4) { animation-delay: 0.2s; }
+    .is-playing .bars-5 span:nth-child(5) { animation-delay: 0.42s; }
+    @keyframes barBeat { 0% { height: 5px; } 50% { height: 17px; } 100% { height: 8px; } }
+
+    .dock-bar {
+      background: rgba(25, 9, 16, 0.93);
+      border: 1px solid rgba(233, 201, 139, 0.38);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 20px 52px rgba(0, 0, 0, 0.74);
+    }
+
+    .yt-action {
+      background: linear-gradient(180deg, #a21e37 0%, #711124 100%);
+      border: 1px solid rgba(248, 193, 202, 0.35);
+    }
+
+    .reveal-item { opacity: 0; transform: translateY(22px); transition: opacity 0.8s ease, transform 0.8s ease; }
+    .reveal-item.shown { opacity: 1; transform: translateY(0); }
+
+    @media print {
+      body { background: #ffffff !important; color: #241418 !important; }
+      #candle-canvas, #seal-section, #countdown-section, #rose-section, #gallery-section, #photo-modal, #wish-section, #vinyl-section, #letter-actions, #mini-dock, #letter-modal, .no-print { display: none !important; }
+      #letter-section { display: block !important; padding: 0 !important; margin: 0 !important; min-height: auto !important; }
+      .parchment-card { box-shadow: none !important; border: 1px solid #d4c4a8 !important; border-radius: 0 !important; width: 100% !important; max-width: 100% !important; }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;antialiased selection:bg-rose-900/50 selection:text-amber-100&quot;&gt;
+
+  &lt;canvas id=&quot;candle-canvas&quot;&gt;&lt;/canvas&gt;
+
+  &lt;main class=&quot;relative z-10 w-full pb-32&quot;&gt;
+
+    &lt;!-- Wax Seal Intro --&gt;
+    &lt;section id=&quot;seal-section&quot; class=&quot;min-h-screen w-full flex flex-col items-center justify-center px-5 py-12 text-center&quot;&gt;
+      &lt;div class=&quot;plum-panel w-full max-w-md rounded-[28px] px-7 py-12 flex flex-col items-center gap-6&quot;&gt;
+        &lt;p class=&quot;font-serif-en tracking-[0.28em] text-amber-200/75 text-xs sm:text-sm uppercase&quot;&gt;
+          Edition III · 2027
+        &lt;/p&gt;
+
+        &lt;div class=&quot;wax-medallion&quot; aria-hidden=&quot;true&quot;&gt;
+          &lt;span class=&quot;font-ruqaa text-2xl sm:text-3xl text-amber-100 tracking-wider&quot;&gt;<span lang="hi-IN">س </span>&amp;amp; <span lang="hi-IN">ن</span>&lt;/span&gt;
+          &lt;span class=&quot;font-serif-en text-xs tracking-[0.24em] text-amber-200/90 mt-1&quot;&gt;2027&lt;/span&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;space-y-2.5&quot;&gt;
+          &lt;h1 class=&quot;font-ruqaa text-3xl sm:text-4xl text-amber-100 leading-relaxed&quot;&gt;
+<span lang="hi-IN">            إهداء خاص لـ </span>&lt;span id=&quot;seal-recipient&quot;&gt;<span lang="hi-IN">نرجس</span>&lt;/span&gt;
+          &lt;/h1&gt;
+          &lt;p class=&quot;font-amiri text-amber-200/85 text-lg sm:text-xl leading-relaxed&quot;&gt;
+<span lang="hi-IN">            بداية سنة جديدة كلها انتِ ونور قلبكِ</span>
+          &lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;button id=&quot;open-gift-btn&quot; type=&quot;button&quot;
+                class=&quot;mt-2 px-10 py-3.5 rounded-full bg-gradient-to-l from-amber-600/90 via-amber-500/90 to-amber-600/90 hover:from-amber-500 hover:to-amber-400 text-[#1b0b0f] font-ruqaa text-lg border border-amber-200/50 shadow-xl transition active:scale-95&quot;&gt;
+<span lang="hi-IN">          افتحي الهدية</span>
+        &lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- 1. Live Countdown to 1 <span lang="hi-IN">يناير 2027 (الجمعة) </span>--&gt;
+    &lt;section id=&quot;countdown-section&quot; class=&quot;min-h-[75vh] w-full flex flex-col items-center justify-center px-5 py-14 text-center&quot;&gt;
+      &lt;div class=&quot;reveal-item w-full max-w-md plum-panel rounded-[28px] px-6 py-10 flex flex-col items-center gap-7&quot;&gt;
+        &lt;div class=&quot;space-y-1&quot;&gt;
+          &lt;div class=&quot;font-ruqaa text-3xl sm:text-4xl text-amber-100&quot;&gt;1 <span lang="hi-IN">يناير 2027</span>&lt;/div&gt;
+          &lt;div class=&quot;font-ruqaa text-xl sm:text-2xl text-amber-200/80&quot;&gt;<span lang="hi-IN">الجمعة</span>&lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;gold-hairline w-36&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;w-full&quot;&gt;
+          &lt;p class=&quot;font-amiri text-base sm:text-lg text-amber-200/85 mb-4&quot;&gt;
+<span lang="hi-IN">            العد التنازلي لبداية سنتنا الجديدة سوية</span>
+          &lt;/p&gt;
+
+          &lt;div id=&quot;cd-grid&quot; class=&quot;grid grid-cols-4 gap-2.5&quot; dir=&quot;rtl&quot;&gt;
+            &lt;div class=&quot;count-cell rounded-2xl py-3 px-1&quot;&gt;
+              &lt;div id=&quot;cd-d&quot; class=&quot;count-num font-serif-en text-2xl font-semibold text-amber-100 leading-none&quot;&gt;00&lt;/div&gt;
+              &lt;div class=&quot;text-xs text-amber-200/75 mt-1.5&quot;&gt;<span lang="hi-IN">يوم</span>&lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;count-cell rounded-2xl py-3 px-1&quot;&gt;
+              &lt;div id=&quot;cd-h&quot; class=&quot;count-num font-serif-en text-2xl font-semibold text-amber-100 leading-none&quot;&gt;00&lt;/div&gt;
+              &lt;div class=&quot;text-xs text-amber-200/75 mt-1.5&quot;&gt;<span lang="hi-IN">ساعة</span>&lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;count-cell rounded-2xl py-3 px-1&quot;&gt;
+              &lt;div id=&quot;cd-m&quot; class=&quot;count-num font-serif-en text-2xl font-semibold text-amber-100 leading-none&quot;&gt;00&lt;/div&gt;
+              &lt;div class=&quot;text-xs text-amber-200/75 mt-1.5&quot;&gt;<span lang="hi-IN">دقيقة</span>&lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div id=&quot;cd-s-cell&quot; class=&quot;count-cell rounded-2xl py-3 px-1&quot;&gt;
+              &lt;div id=&quot;cd-s&quot; class=&quot;count-num font-serif-en text-2xl font-semibold text-amber-100 leading-none&quot;&gt;00&lt;/div&gt;
+              &lt;div class=&quot;text-xs text-amber-200/75 mt-1.5&quot;&gt;<span lang="hi-IN">ثانية</span>&lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;p id=&quot;cd-done&quot; class=&quot;hidden font-ruqaa text-xl sm:text-2xl text-amber-100 py-3 leading-relaxed&quot;&gt;
+<span lang="hi-IN">            بدأت سنتنا الجديدة وياكِ كل عام وانتِ حبيبتي</span>
+          &lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;a href=&quot;#rose-section&quot; class=&quot;text-amber-200/85 hover:text-amber-100 transition text-base inline-flex items-center gap-2&quot;&gt;
+          &lt;span&gt;<span lang="hi-IN">افتحي الوردة الحمراء</span>&lt;/span&gt;
+          &lt;svg class=&quot;w-4 h-4 animate-bounce&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; viewBox=&quot;0 0 24 24&quot;&gt;
+            &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; stroke-width=&quot;1.8&quot; d=&quot;M19 9l-7 7-7-7&quot;/&gt;
+          &lt;/svg&gt;
+        &lt;/a&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- 2. Interactive Crimson Rose Bloom --&gt;
+    &lt;section id=&quot;rose-section&quot; class=&quot;no-print w-full flex flex-col items-center justify-center px-5 py-12&quot;&gt;
+      &lt;div class=&quot;reveal-item rose-frame w-full max-w-xl px-5 sm:px-9 py-10 flex flex-col items-center text-center&quot;&gt;
+        &lt;div id=&quot;rose-particles&quot; class=&quot;rose-particles&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+
+        &lt;p class=&quot;font-serif-en tracking-[0.28em] text-amber-200/75 text-xs sm:text-sm uppercase relative z-10&quot;&gt;
+          CRIMSON BLOOM · 2027
+        &lt;/p&gt;
+        &lt;h2 class=&quot;font-ruqaa text-3xl sm:text-4xl text-amber-100 mt-2 relative z-10&quot;&gt;
+<span lang="hi-IN">          الوردة الحمراء التفاعلية</span>
+        &lt;/h2&gt;
+        &lt;p id=&quot;rose-hint&quot; class=&quot;font-amiri text-base sm:text-lg text-amber-200/85 mt-2 mb-7 relative z-10&quot;&gt;
+<span lang="hi-IN">          اضغطي على الوردة حتى تنفتح وتطلع منها أبيات حب وقلوب</span>
+        &lt;/p&gt;
+
+        &lt;button id=&quot;rose-btn&quot; type=&quot;button&quot; aria-label=&quot;<span lang="hi-IN">تفتيح الوردة الحمراء</span>&quot;
+                class=&quot;rose-trigger relative z-10 flex items-center justify-center focus:outline-none&quot;&gt;
+          &lt;span class=&quot;rose-halo&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;
+          &lt;svg viewBox=&quot;0 0 240 240&quot; class=&quot;w-full h-full relative z-10&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;
+            &lt;defs&gt;
+              &lt;radialGradient id=&quot;pOuter3&quot; cx=&quot;50%&quot; cy=&quot;35%&quot; r=&quot;65%&quot;&gt;
+                &lt;stop offset=&quot;0%&quot; stop-color=&quot;#ce2b49&quot;/&gt;
+                &lt;stop offset=&quot;62%&quot; stop-color=&quot;#8e152c&quot;/&gt;
+                &lt;stop offset=&quot;100%&quot; stop-color=&quot;#4e0917&quot;/&gt;
+              &lt;/radialGradient&gt;
+              &lt;radialGradient id=&quot;pMid3&quot; cx=&quot;50%&quot; cy=&quot;30%&quot; r=&quot;65%&quot;&gt;
+                &lt;stop offset=&quot;0%&quot; stop-color=&quot;#e33e5b&quot;/&gt;
+                &lt;stop offset=&quot;65%&quot; stop-color=&quot;#a21a33&quot;/&gt;
+                &lt;stop offset=&quot;100%&quot; stop-color=&quot;#5e0c1c&quot;/&gt;
+              &lt;/radialGradient&gt;
+              &lt;radialGradient id=&quot;pCore3&quot; cx=&quot;50%&quot; cy=&quot;35%&quot; r=&quot;65%&quot;&gt;
+                &lt;stop offset=&quot;0%&quot; stop-color=&quot;#f57188&quot;/&gt;
+                &lt;stop offset=&quot;60%&quot; stop-color=&quot;#bc1f3d&quot;/&gt;
+                &lt;stop offset=&quot;100%&quot; stop-color=&quot;#6b0e21&quot;/&gt;
+              &lt;/radialGradient&gt;
+            &lt;/defs&gt;
+            &lt;path d=&quot;M120 154C118 184 120 212 122 234&quot; stroke=&quot;#2f5736&quot; stroke-width=&quot;5&quot; stroke-linecap=&quot;round&quot;/&gt;
+            &lt;path d=&quot;M119 194C96 186 80 194 74 208C92 212 108 207 119 194Z&quot; fill=&quot;#2c5232&quot;/&gt;
+            &lt;path d=&quot;M121 200C144 191 161 198 168 213C149 217 133 212 121 200Z&quot; fill=&quot;#244529&quot;/&gt;
+            &lt;g class=&quot;petal-outer p-bottom-o&quot;&gt;&lt;path d=&quot;M120 112C156 112 184 136 176 164C166 186 138 190 120 176C102 190 74 186 64 164C56 136 84 112 120 112Z&quot; fill=&quot;url(#pOuter3)&quot;/&gt;&lt;/g&gt;
+            &lt;g class=&quot;petal-outer p-left-o&quot;&gt;&lt;path d=&quot;M116 110C76 92 42 114 48 146C55 170 86 176 116 158Z&quot; fill=&quot;url(#pOuter3)&quot;/&gt;&lt;/g&gt;
+            &lt;g class=&quot;petal-outer p-right-o&quot;&gt;&lt;path d=&quot;M124 110C164 92 198 114 192 146C185 170 154 176 124 158Z&quot; fill=&quot;url(#pOuter3)&quot;/&gt;&lt;/g&gt;
+            &lt;g class=&quot;petal-outer p-top-o&quot;&gt;&lt;path d=&quot;M120 42C154 42 178 72 170 104C160 124 138 132 120 132C102 132 80 124 70 104C62 72 86 42 120 42Z&quot; fill=&quot;url(#pOuter3)&quot;/&gt;&lt;/g&gt;
+            &lt;g class=&quot;petal-mid p-left-m&quot;&gt;&lt;path d=&quot;M118 76C88 68 68 94 75 124C83 144 103 150 118 142Z&quot; fill=&quot;url(#pMid3)&quot;/&gt;&lt;/g&gt;
+            &lt;g class=&quot;petal-mid p-right-m&quot;&gt;&lt;path d=&quot;M122 76C152 68 172 94 165 124C157 144 137 150 122 142Z&quot; fill=&quot;url(#pMid3)&quot;/&gt;&lt;/g&gt;
+            &lt;g class=&quot;petal-mid p-center-m&quot;&gt;&lt;path d=&quot;M120 62C146 62 162 88 156 118C148 138 133 148 120 148C107 148 92 138 84 118C78 88 94 62 120 62Z&quot; fill=&quot;url(#pMid3)&quot;/&gt;&lt;/g&gt;
+            &lt;g class=&quot;petal-core&quot;&gt;
+              &lt;circle cx=&quot;120&quot; cy=&quot;96&quot; r=&quot;24&quot; fill=&quot;rgba(245, 206, 130, 0.28)&quot; class=&quot;petal-glow&quot;/&gt;
+              &lt;path d=&quot;M120 74C136 74 146 90 142 108C136 122 127 128 120 128C113 128 104 122 98 108C94 90 104 74 120 74Z&quot; fill=&quot;url(#pCore3)&quot;/&gt;
+              &lt;path d=&quot;M111 94C116 86 126 86 130 96C132 104 125 112 119 112&quot; stroke=&quot;#ffe4b3&quot; stroke-width=&quot;1.6&quot; stroke-linecap=&quot;round&quot;/&gt;
+            &lt;/g&gt;
+          &lt;/svg&gt;
+        &lt;/button&gt;
+
+        &lt;div id=&quot;rose-verse-banner&quot; class=&quot;verse-banner w-full rounded-2xl px-5 py-5 mt-6 relative z-10&quot;&gt;
+          &lt;div class=&quot;font-serif-en text-[11px] tracking-[0.24em] uppercase text-[#8f672c] mb-1.5&quot;&gt;
+            VERSE · &lt;span id=&quot;rose-verse-num&quot;&gt;1 / 6&lt;/span&gt;
+          &lt;/div&gt;
+          &lt;p id=&quot;rose-verse-text&quot; class=&quot;font-ruqaa text-xl sm:text-2xl leading-relaxed text-[#241418]&quot;&gt;
+<span lang="hi-IN">            نرجس انتِ الوردة اللي تفتح كل ما يمر اسمكِ على بالي</span>
+          &lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;w-full grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-5 relative z-10&quot;&gt;
+          &lt;button id=&quot;rose-next-btn&quot; type=&quot;button&quot; class=&quot;py-3 px-4 rounded-full bg-amber-500/90 hover:bg-amber-400 text-[#1b0b0f] font-ruqaa text-base transition active:scale-95&quot;&gt;
+<span lang="hi-IN">            بيت ثاني</span>
+          &lt;/button&gt;
+          &lt;button id=&quot;rose-reset-btn&quot; type=&quot;button&quot; class=&quot;py-3 px-4 rounded-full bg-[#2e141c] hover:bg-[#3e1b26] text-amber-100 border border-amber-300/35 font-ruqaa text-base transition active:scale-95&quot;&gt;
+<span lang="hi-IN">            تفتح من جديد</span>
+          &lt;/button&gt;
+          &lt;button id=&quot;rose-hearts-btn&quot; type=&quot;button&quot; class=&quot;py-3 px-4 rounded-full bg-gradient-to-l from-[#8d1930] to-[#630f20] text-amber-50 border border-amber-300/35 font-ruqaa text-base transition active:scale-95&quot;&gt;
+<span lang="hi-IN">            مطر قلوب</span>
+          &lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- 3. Standalone Photo Cards Gallery --&gt;
+    &lt;section id=&quot;gallery-section&quot; class=&quot;no-print w-full px-5 py-12 max-w-4xl mx-auto text-center&quot;&gt;
+      &lt;div class=&quot;reveal-item space-y-6&quot;&gt;
+        &lt;div class=&quot;gold-hairline w-32 mx-auto&quot;&gt;&lt;/div&gt;
+        &lt;p class=&quot;font-serif-en tracking-[0.26em] text-amber-200/75 text-xs uppercase&quot;&gt;GALLERY CARDS&lt;/p&gt;
+        &lt;h2 class=&quot;font-ruqaa text-3xl sm:text-4xl text-amber-100&quot;&gt;<span lang="hi-IN">بطاقات صورنا</span>&lt;/h2&gt;
+        &lt;p class=&quot;font-amiri text-base sm:text-lg text-amber-200/80 max-w-xl mx-auto&quot;&gt;
+<span lang="hi-IN">          اضغطي على أي بطاقة حتى تكبر وتكدرين تبدليها بصوركم الخاصة</span>
+        &lt;/p&gt;
+
+        &lt;div class=&quot;grid grid-cols-1 sm:grid-cols-3 gap-5 mt-8&quot;&gt;
+          &lt;article class=&quot;frame-card&quot; data-card=&quot;0&quot; role=&quot;button&quot; tabindex=&quot;0&quot;&gt;
+            &lt;div class=&quot;frame-media&quot;&gt;
+              &lt;img id=&quot;card-img-0&quot; src=&quot;https://placehold.co/800x600/3a0f1f/e9c98b?text=Narjis+2027&quot;
+                   onerror=&quot;this.src='https://placehold.co/800x600/240b12/f8f3e8?text=2027'&quot; alt=&quot;<span lang="hi-IN">بطاقة أولى</span>&quot; /&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;px-4 py-4&quot;&gt;
+              &lt;p id=&quot;card-cap-0&quot; class=&quot;font-ruqaa text-lg text-amber-100&quot;&gt;<span lang="hi-IN">ضحكتكِ لحالها تكفي تحلي كل يوم يمر</span>&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/article&gt;
+
+          &lt;article class=&quot;frame-card&quot; data-card=&quot;1&quot; role=&quot;button&quot; tabindex=&quot;0&quot;&gt;
+            &lt;div class=&quot;frame-media&quot;&gt;
+              &lt;img id=&quot;card-img-1&quot; src=&quot;https://placehold.co/800x600/2a0d19/f8f3e8?text=Always+You&quot;
+                   onerror=&quot;this.src='https://placehold.co/800x600/240b12/e9c98b?text=2027'&quot; alt=&quot;<span lang="hi-IN">بطاقة ثانية</span>&quot; /&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;px-4 py-4&quot;&gt;
+              &lt;p id=&quot;card-cap-1&quot; class=&quot;font-ruqaa text-lg text-amber-100&quot;&gt;<span lang="hi-IN">وجودكِ يمي أمان ما يتعوض بأي مكان</span>&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/article&gt;
+
+          &lt;article class=&quot;frame-card&quot; data-card=&quot;2&quot; role=&quot;button&quot; tabindex=&quot;0&quot;&gt;
+            &lt;div class=&quot;frame-media&quot;&gt;
+              &lt;img id=&quot;card-img-2&quot; src=&quot;https://placehold.co/800x600/461428/e9c98b?text=Our+Light&quot;
+                   onerror=&quot;this.src='https://placehold.co/800x600/240b12/f8f3e8?text=2027'&quot; alt=&quot;<span lang="hi-IN">بطاقة ثالثة</span>&quot; /&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;px-4 py-4&quot;&gt;
+              &lt;p id=&quot;card-cap-2&quot; class=&quot;font-ruqaa text-lg text-amber-100&quot;&gt;<span lang="hi-IN">كل تفصيل وياكِ يكتب سطر جديد بحكايتنا</span>&lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/article&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;pt-2&quot;&gt;
+          &lt;label for=&quot;card-upload&quot; class=&quot;cursor-pointer inline-block px-5 py-2.5 rounded-full bg-[#2b141c] hover:bg-[#3c1c27] text-amber-100 border border-amber-300/35 transition text-sm sm:text-base&quot;&gt;
+<span lang="hi-IN">            اختيار صور من جهازكِ</span>
+          &lt;/label&gt;
+          &lt;input id=&quot;card-upload&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple class=&quot;hidden&quot; /&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- 4. Editable Ivory Parchment Letter --&gt;
+    &lt;section id=&quot;letter-section&quot; class=&quot;min-h-screen w-full flex flex-col items-center justify-center px-4 sm:px-6 pt-12 pb-16&quot;&gt;
+      &lt;div class=&quot;reveal-item w-full max-w-2xl&quot;&gt;
+        &lt;div class=&quot;parchment-card p-3 sm:p-5&quot;&gt;
+          &lt;div class=&quot;parchment-inner px-6 sm:px-12 py-12 sm:py-16&quot;&gt;
+            &lt;p class=&quot;font-serif-en text-center tracking-[0.25em] text-xs uppercase text-[#8a6834] mb-2&quot;&gt;
+              Editorial Letter · 2027
+            &lt;/p&gt;
+            &lt;h2 class=&quot;font-ruqaa text-2xl sm:text-3xl text-center text-[#241418] mb-8&quot;&gt;
+<span lang="hi-IN">              عزيزتي </span>&lt;span id=&quot;letter-to&quot;&gt;<span lang="hi-IN">نرجس</span>&lt;/span&gt;
+            &lt;/h2&gt;
+
+            &lt;div id=&quot;letter-copy&quot; class=&quot;space-y-6 text-center text-[18px] sm:text-[20px] leading-[2.15] text-[#241418] font-amiri whitespace-pre-line&quot;&gt;
+<span lang="hi-IN">مع بداية عام جديد أجدني ممتن لوجودكِ في حياتي وأتمنى أن تحمل لكِ الأيام القادمة كل ما يتمناه قلبكِ من فرح وطمأنينة فهناك أشخاص يجعلون للأعوام معنى أجمل وانتِ أقربهم إلى قلبي</span>
+
+<span lang="hi-IN">عام جديد أتمنى عاما مليئا بنا بتفاصيلنا وأحاديثنا وضحكاتنا وبكل اللحظات التي نصنعها معا وأن تبقى المودة بيننا أكبر من كل الظروف</span>
+
+<span lang="hi-IN">أملك أمنية أجمل من أن أراكِ سعيدة وأن أكون جزءا من سعادتكِ وأن تمضي بنا الحياة إلى أعوام جميلة</span>
+
+<span lang="hi-IN">عام وانتِ أجمل من كل الأمنيات وأقرب إلى قلبي من كل المسافات وكل عام ونحن نختار بعضنا</span>
+            &lt;/div&gt;
+
+            &lt;div class=&quot;mt-12 text-center&quot;&gt;
+              &lt;div class=&quot;w-24 h-px bg-[#98763f]/50 mx-auto mb-5&quot;&gt;&lt;/div&gt;
+              &lt;p class=&quot;font-ruqaa text-2xl text-[#241418]&quot;&gt;
+<span lang="hi-IN">                من </span>&lt;span id=&quot;letter-from&quot;&gt;<span lang="hi-IN">سجاد</span>&lt;/span&gt;
+              &lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div id=&quot;letter-actions&quot; class=&quot;no-print mt-8 flex flex-wrap items-center justify-center gap-3&quot;&gt;
+          &lt;button id=&quot;letter-edit-btn&quot; type=&quot;button&quot; class=&quot;px-5 py-2.5 rounded-full bg-[#2b141c] hover:bg-[#3c1c27] text-amber-100 border border-amber-300/35 transition text-sm sm:text-base&quot;&gt;
+<span lang="hi-IN">            تعديل الرسالة أو الاسم</span>
+          &lt;/button&gt;
+          &lt;button id=&quot;letter-print-btn&quot; type=&quot;button&quot; class=&quot;px-5 py-2.5 rounded-full bg-amber-600/85 hover:bg-amber-500 text-[#1b0b0f] font-bold border border-amber-200/45 transition text-sm sm:text-base&quot;&gt;
+<span lang="hi-IN">            حفظ كـ </span>PDF <span lang="hi-IN">أو طباعة</span>
+          &lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- 5. Wish -&gt; Question -&gt; Golden Ring --&gt;
+    &lt;section id=&quot;wish-section&quot; class=&quot;no-print w-full px-5 py-12 max-w-2xl mx-auto text-center&quot;&gt;
+      &lt;div class=&quot;reveal-item plum-panel rounded-[26px] px-6 sm:px-10 py-10 space-y-6&quot;&gt;
+        &lt;p class=&quot;font-serif-en tracking-[0.28em] text-amber-200/75 text-xs uppercase&quot;&gt;WISH &amp;amp; PROMISE · 2027&lt;/p&gt;
+
+        &lt;div id=&quot;step-wish&quot; class=&quot;space-y-5&quot;&gt;
+          &lt;h2 class=&quot;font-ruqaa text-3xl sm:text-4xl text-amber-100&quot;&gt;<span lang="hi-IN">أمنية</span>&lt;/h2&gt;
+          &lt;p class=&quot;font-amiri text-base sm:text-lg text-amber-200/85&quot;&gt;
+<span lang="hi-IN">            دوسي واكتبي أمنيتكِ لسنة 2027 حتى تطلعلكِ البطاقة بعدها</span>
+          &lt;/p&gt;
+          &lt;button id=&quot;open-wish-btn&quot; type=&quot;button&quot; class=&quot;px-7 py-3 rounded-full bg-amber-500/90 hover:bg-amber-400 text-[#1b0b0f] font-ruqaa text-lg transition active:scale-95&quot;&gt;
+<span lang="hi-IN">            اكتبي أمنيتكِ</span>
+          &lt;/button&gt;
+
+          &lt;div id=&quot;wish-box&quot; class=&quot;hidden space-y-4&quot;&gt;
+            &lt;textarea id=&quot;wish-input&quot; rows=&quot;3&quot; placeholder=&quot;<span lang="hi-IN">اكتبي هنا شنو تتمنين يصير بسنتنا الجديدة</span>&quot;
+                      class=&quot;w-full rounded-2xl bg-[#12070c] border border-amber-300/35 px-4 py-3 text-amber-50 font-amiri text-lg focus:outline-none focus:border-amber-300&quot;&gt;&lt;/textarea&gt;
+            &lt;button id=&quot;save-wish-btn&quot; type=&quot;button&quot; class=&quot;px-9 py-3 rounded-full bg-gradient-to-l from-amber-500 to-amber-400 text-[#1b0b0f] font-ruqaa text-lg transition active:scale-95&quot;&gt;
+<span lang="hi-IN">              حفظ الأمنية</span>
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div id=&quot;step-question&quot; class=&quot;hidden space-y-6 pt-2&quot;&gt;
+          &lt;div class=&quot;rounded-2xl bg-[#14070d]/80 border border-amber-300/25 px-5 py-4&quot;&gt;
+            &lt;div class=&quot;text-xs tracking-[0.2em] uppercase font-serif-en text-amber-200/70 mb-1&quot;&gt;YOUR WISH&lt;/div&gt;
+            &lt;p id=&quot;wish-output&quot; class=&quot;font-ruqaa text-xl text-amber-100 leading-relaxed&quot;&gt;&lt;/p&gt;
+          &lt;/div&gt;
+          &lt;div class=&quot;gold-hairline w-32 mx-auto&quot;&gt;&lt;/div&gt;
+          &lt;h3 class=&quot;font-ruqaa text-3xl sm:text-4xl text-amber-100&quot;&gt;<span lang="hi-IN">تحبيني</span>&lt;/h3&gt;
+          &lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 gap-4&quot;&gt;
+            &lt;button id=&quot;ans-yes&quot; type=&quot;button&quot; class=&quot;answer-btn py-4 px-6 rounded-2xl font-ruqaa text-2xl active:scale-95&quot;&gt;<span lang="hi-IN">نعم</span>&lt;/button&gt;
+            &lt;button id=&quot;ans-adore&quot; type=&quot;button&quot; class=&quot;answer-btn py-4 px-6 rounded-2xl font-ruqaa text-2xl active:scale-95&quot;&gt;<span lang="hi-IN">أموت عليك</span>&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div id=&quot;step-ring&quot; class=&quot;hidden ring-vault px-6 py-9 space-y-5&quot;&gt;
+          &lt;div id=&quot;ring-sparks&quot; class=&quot;absolute inset-0 pointer-events-none overflow-hidden&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+          &lt;div id=&quot;ring-box&quot; class=&quot;relative w-40 h-40 mx-auto flex items-center justify-center z-10&quot;&gt;
+            &lt;svg viewBox=&quot;0 0 180 180&quot; class=&quot;w-full h-full&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; aria-label=&quot;<span lang="hi-IN">خاتم ذهبي</span>&quot;&gt;
+              &lt;defs&gt;
+                &lt;linearGradient id=&quot;ringGrad3&quot; x1=&quot;25&quot; y1=&quot;30&quot; x2=&quot;155&quot; y2=&quot;155&quot; gradientUnits=&quot;userSpaceOnUse&quot;&gt;
+                  &lt;stop offset=&quot;0%&quot; stop-color=&quot;#fff0c2&quot;/&gt;
+                  &lt;stop offset=&quot;35%&quot; stop-color=&quot;#e9c98b&quot;/&gt;
+                  &lt;stop offset=&quot;72%&quot; stop-color=&quot;#b78d4a&quot;/&gt;
+                  &lt;stop offset=&quot;100%&quot; stop-color=&quot;#f7dfa5&quot;/&gt;
+                &lt;/linearGradient&gt;
+              &lt;/defs&gt;
+              &lt;rect x=&quot;28&quot; y=&quot;118&quot; width=&quot;124&quot; height=&quot;38&quot; rx=&quot;10&quot; fill=&quot;#4a0d1c&quot; stroke=&quot;#e9c98b&quot; stroke-width=&quot;2&quot;/&gt;
+              &lt;path d=&quot;M36 118L48 94H132L144 118&quot; fill=&quot;#6b1429&quot; stroke=&quot;#e9c98b&quot; stroke-width=&quot;1.8&quot;/&gt;
+              &lt;circle cx=&quot;90&quot; cy=&quot;86&quot; r=&quot;34&quot; stroke=&quot;url(#ringGrad3)&quot; stroke-width=&quot;11&quot;/&gt;
+              &lt;polygon points=&quot;90,34 106,50 90,62 74,50&quot; fill=&quot;#fff5d6&quot; stroke=&quot;#ffe8b0&quot; stroke-width=&quot;1.8&quot;/&gt;
+            &lt;/svg&gt;
+          &lt;/div&gt;
+          &lt;p id=&quot;ring-message&quot; class=&quot;font-ruqaa text-2xl sm:text-3xl text-amber-100 leading-relaxed relative z-10&quot;&gt;
+<span lang="hi-IN">            هذا الخاتم الذهبي إلكِ يا أغلى ما في عمري</span>
+          &lt;/p&gt;
+          &lt;button id=&quot;ring-again-btn&quot; type=&quot;button&quot; class=&quot;relative z-10 px-6 py-2.5 rounded-full bg-[#2a1219] text-amber-100 border border-amber-300/35 text-sm font-ruqaa&quot;&gt;
+<span lang="hi-IN">            إعادة التجربة</span>
+          &lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- 6. Synced Vinyl Record Showcase (last) --&gt;
+    &lt;section id=&quot;vinyl-section&quot; class=&quot;no-print w-full flex flex-col items-center justify-center px-5 pt-10 pb-20 text-center&quot;&gt;
+      &lt;div class=&quot;reveal-item w-full max-w-md flex flex-col items-center&quot;&gt;
+        &lt;p class=&quot;font-serif-en tracking-[0.28em] text-amber-200/75 text-xs sm:text-sm uppercase&quot;&gt;OUR SONG FOR 2027&lt;/p&gt;
+        &lt;h3 class=&quot;font-ruqaa text-3xl sm:text-4xl text-amber-100 mt-2&quot;&gt;<span lang="hi-IN">أغنيتنا للعام الجديد</span>&lt;/h3&gt;
+        &lt;p class=&quot;font-amiri text-amber-200/75 text-base sm:text-lg mt-2 mb-6 px-2&quot;&gt;
+<span lang="hi-IN">          اضغطي على الأسطوانة لتحريكها أو افتحي الأغنية مباشرة على يوتيوب</span>
+        &lt;/p&gt;
+
+        &lt;div id=&quot;vinyl-deck&quot; class=&quot;vinyl-deck w-full px-6 py-9 flex flex-col items-center&quot;&gt;
+          &lt;div class=&quot;font-ruqaa text-2xl sm:text-3xl text-amber-100&quot;&gt;<span lang="hi-IN">كل عام وأنتِ حبيبي</span>&lt;/div&gt;
+          &lt;div class=&quot;text-sm sm:text-base text-amber-200/75 mt-1 mb-7&quot;&gt;<span lang="hi-IN">راشد الماجد</span>&lt;/div&gt;
+
+          &lt;button id=&quot;disc-btn&quot; type=&quot;button&quot; aria-label=&quot;<span lang="hi-IN">تحريك أو إيقاف الأسطوانة</span>&quot; class=&quot;disc-lg focus:outline-none&quot;&gt;
+            &lt;div class=&quot;disc-label&quot;&gt;
+              &lt;span class=&quot;font-serif-en text-[9px] tracking-[0.16em] font-semibold uppercase&quot;&gt;FOR NARJES&lt;/span&gt;
+              &lt;span class=&quot;font-serif-en text-sm font-bold mt-0.5&quot;&gt;2027&lt;/span&gt;
+              &lt;span class=&quot;w-2.5 h-2.5 rounded-full bg-[#170c0f] border border-amber-100/80 mt-1&quot;&gt;&lt;/span&gt;
+            &lt;/div&gt;
+          &lt;/button&gt;
+
+          &lt;div class=&quot;bars-5 mt-7 mb-6&quot; aria-hidden=&quot;true&quot;&gt;
+            &lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div class=&quot;w-full space-y-3&quot;&gt;
+            &lt;button id=&quot;disc-toggle-btn&quot; type=&quot;button&quot; class=&quot;w-full py-3.5 px-5 rounded-full bg-[#2b141c] hover:bg-[#3a1b25] text-amber-100 border border-amber-300/35 transition text-base sm:text-lg font-ruqaa&quot;&gt;
+              &lt;span id=&quot;disc-toggle-label&quot;&gt;<span lang="hi-IN">تحريك الأسطوانة</span>&lt;/span&gt;
+            &lt;/button&gt;
+            &lt;a href=&quot;https://www.youtube.com/results?search_query=%D9%83%D9%84+%D8%B9%D8%A7%D9%85+%D9%88%D8%A7%D9%86%D8%AA+%D8%AD%D8%A8%D9%8A%D8%A8%D9%8A+%D8%B1%D8%A7%D8%B4%D8%AF+%D8%A7%D9%84%D9%85%D8%A7%D8%AC%D8%AF&quot;
+               target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;
+               class=&quot;yt-action w-full py-3.5 px-5 rounded-full text-amber-50 transition flex items-center justify-center gap-2 text-base sm:text-lg font-ruqaa&quot;&gt;
+              &lt;span&gt;<span lang="hi-IN">استمع للأغنية على يوتيوب</span>&lt;/span&gt;
+            &lt;/a&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;!-- Edit Letter Modal --&gt;
+  &lt;div id=&quot;letter-modal&quot; class=&quot;no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4&quot;&gt;
+    &lt;div class=&quot;w-full max-w-lg rounded-2xl bg-[#1d0c14] border border-amber-300/30 p-6 shadow-2xl text-amber-50&quot;&gt;
+      &lt;div class=&quot;flex items-center justify-between mb-4&quot;&gt;
+        &lt;h3 class=&quot;font-ruqaa text-2xl text-amber-100&quot;&gt;<span lang="hi-IN">تعديل الرسالة</span>&lt;/h3&gt;
+        &lt;button id=&quot;modal-close&quot; type=&quot;button&quot; class=&quot;text-amber-200/70 hover:text-amber-100 text-2xl&quot;&gt;&amp;times;&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;space-y-4&quot;&gt;
+        &lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 gap-3&quot;&gt;
+          &lt;input id=&quot;in-to&quot; type=&quot;text&quot; class=&quot;w-full rounded-xl bg-[#11070c] border border-amber-300/25 px-3 py-2 text-amber-50&quot; /&gt;
+          &lt;input id=&quot;in-from&quot; type=&quot;text&quot; class=&quot;w-full rounded-xl bg-[#11070c] border border-amber-300/25 px-3 py-2 text-amber-50&quot; /&gt;
+        &lt;/div&gt;
+        &lt;textarea id=&quot;in-copy&quot; rows=&quot;6&quot; class=&quot;w-full rounded-xl bg-[#11070c] border border-amber-300/25 px-3 py-2 text-amber-50 leading-relaxed&quot;&gt;&lt;/textarea&gt;
+        &lt;div class=&quot;flex justify-end gap-3&quot;&gt;
+          &lt;button id=&quot;modal-cancel&quot; type=&quot;button&quot; class=&quot;px-4 py-2 rounded-full border border-amber-300/25 text-amber-200/80&quot;&gt;<span lang="hi-IN">إلغاء</span>&lt;/button&gt;
+          &lt;button id=&quot;modal-save&quot; type=&quot;button&quot; class=&quot;px-6 py-2 rounded-full bg-amber-500 text-[#1b0b0f] font-bold&quot;&gt;<span lang="hi-IN">حفظ التعديلات</span>&lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Photo Lightbox Modal --&gt;
+  &lt;div id=&quot;photo-modal&quot; class=&quot;no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4&quot;&gt;
+    &lt;div class=&quot;w-full max-w-2xl rounded-3xl bg-[#1d0c14] border border-amber-300/40 p-4 sm:p-6 shadow-2xl text-center space-y-4&quot;&gt;
+      &lt;div class=&quot;flex items-center justify-between&quot;&gt;
+        &lt;span class=&quot;font-serif-en tracking-[0.22em] text-xs uppercase text-amber-200/75&quot;&gt;MEMORY CARD&lt;/span&gt;
+        &lt;button id=&quot;photo-close&quot; type=&quot;button&quot; class=&quot;text-amber-200/80 hover:text-amber-100 text-3xl leading-none px-2&quot;&gt;&amp;times;&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;w-full max-h-[65vh] overflow-hidden rounded-2xl border border-amber-300/25 bg-[#10070c]&quot;&gt;
+        &lt;img id=&quot;photo-view&quot; src=&quot;&quot; alt=&quot;<span lang="hi-IN">صورة مكبرة</span>&quot; class=&quot;w-full h-full max-h-[65vh] object-contain mx-auto&quot; /&gt;
+      &lt;/div&gt;
+      &lt;p id=&quot;photo-caption&quot; class=&quot;font-ruqaa text-2xl text-amber-100&quot;&gt;&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Floating 32s Mini-Player Dock --&gt;
+  &lt;div id=&quot;mini-dock&quot; class=&quot;no-print fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-24px)] max-w-[440px]&quot;&gt;
+    &lt;div class=&quot;dock-bar rounded-full px-3 py-2.5 flex items-center gap-3&quot;&gt;
+      &lt;div id=&quot;dock-disc&quot; class=&quot;disc-mini&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;flex-1 min-w-0&quot;&gt;
+        &lt;div class=&quot;flex items-center justify-between gap-2&quot;&gt;
+          &lt;div class=&quot;min-w-0&quot;&gt;
+            &lt;div class=&quot;text-sm font-bold text-amber-100 truncate leading-tight&quot;&gt;<span lang="hi-IN">كل عام وأنتِ حبيبي</span>&lt;/div&gt;
+            &lt;div class=&quot;text-[11px] text-amber-200/70 truncate leading-tight&quot;&gt;<span lang="hi-IN">راشد الماجد</span>&lt;/div&gt;
+          &lt;/div&gt;
+          &lt;span id=&quot;dock-time&quot; class=&quot;text-[11px] font-serif-en text-amber-200/80 tabular-nums&quot; dir=&quot;ltr&quot;&gt;0:00 / 0:32&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;div id=&quot;dock-track&quot; class=&quot;mt-1.5 h-[3px] rounded-full bg-amber-100/15 overflow-hidden cursor-pointer&quot;&gt;
+          &lt;div id=&quot;dock-fill&quot; class=&quot;h-full w-0 rounded-full bg-gradient-to-l from-amber-300 to-amber-500&quot;&gt;&lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;button id=&quot;dock-play&quot; type=&quot;button&quot; aria-label=&quot;<span lang="hi-IN">تشغيل أو إيقاف</span>&quot;
+              class=&quot;w-9 h-9 rounded-full bg-amber-500 hover:bg-amber-400 text-[#1b0b0f] flex items-center justify-center transition active:scale-95&quot;&gt;
+        &lt;svg id=&quot;dock-play-svg&quot; class=&quot;w-4 h-4 translate-x-[0.5px]&quot; fill=&quot;currentColor&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M8 5v14l11-7z&quot;/&gt;&lt;/svg&gt;
+        &lt;svg id=&quot;dock-pause-svg&quot; class=&quot;w-4 h-4 hidden&quot; fill=&quot;currentColor&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M6 19h4V5H6v14zm8-14v14h4V5h-4z&quot;/&gt;&lt;/svg&gt;
+      &lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;script&gt;
+    (function () {
+      const el = (id) =&gt; document.getElementById(id);
+
+      // Reveal observer
+      const items = document.querySelectorAll('.reveal-item');
+      if ('IntersectionObserver' in window) {
+        const obs = new IntersectionObserver((entries) =&gt; {
+          entries.forEach((e) =&gt; { if (e.isIntersecting) e.target.classList.add('shown'); });
+        }, { threshold: 0.12 });
+        items.forEach((n) =&gt; obs.observe(n));
+      } else {
+        items.forEach((n) =&gt; n.classList.add('shown'));
+      }
+
+      // Countdown to 1 <span lang="hi-IN">يناير 2027</span>
+      const target = new Date('2027-01-01T00:00:00').getTime();
+      const pad = (n) =&gt; (n &lt; 10 ? `0${n}` : `${n}`);
+      function tick() {
+        const diff = target - Date.now();
+        if (diff &lt;= 0) {
+          el('cd-grid')?.classList.add('hidden');
+          el('cd-done')?.classList.remove('hidden');
+          return;
+        }
+        if (el('cd-d')) el('cd-d').textContent = pad(Math.floor(diff / 86400000));
+        if (el('cd-h')) el('cd-h').textContent = pad(Math.floor((diff / 3600000) % 24));
+        if (el('cd-m')) el('cd-m').textContent = pad(Math.floor((diff / 60000) % 60));
+        if (el('cd-s')) el('cd-s').textContent = pad(Math.floor((diff / 1000) % 60));
+        const cell = el('cd-s-cell');
+        if (cell) { cell.classList.remove('cell-pulse'); void cell.offsetWidth; cell.classList.add('cell-pulse'); }
+      }
+
+      // Web Audio chime engine
+      let ctx = null;
+      let gain = null;
+      function ensureCtx() {
+        try {
+          if (!ctx) {
+            const C = window.AudioContext || window.webkitAudioContext;
+            if (!C) return false;
+            ctx = new C();
+            gain = ctx.createGain();
+            gain.gain.value = 0.13;
+            gain.connect(ctx.destination);
+          }
+          if (ctx.state === 'suspended') ctx.resume();
+          return true;
+        } catch (e) { return false; }
+      }
+
+      function tone(freq, dur = 1.8, vol = 0.25) {
+        if (!ctx || !gain) return;
+        try {
+          const now = ctx.currentTime;
+          const osc = ctx.createOscillator();
+          const env = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now);
+          env.gain.setValueAtTime(0.001, now);
+          env.gain.exponentialRampToValueAtTime(vol, now + 0.05);
+          env.gain.exponentialRampToValueAtTime(0.0008, now + dur);
+          osc.connect(env);
+          env.connect(gain);
+          osc.start(now);
+          osc.stop(now + dur + 0.1);
+        } catch (e) {}
+      }
+
+      function bloomChime() {
+        if (!ensureCtx()) return;
+        tone(523.25, 1.3, 0.2);
+        setTimeout(() =&gt; tone(659.25, 1.5, 0.19), 110);
+        setTimeout(() =&gt; tone(783.99, 2.0, 0.2), 230);
+      }
+
+      function ringChime() {
+        if (!ensureCtx()) return;
+        tone(587.33, 1.5, 0.22);
+        setTimeout(() =&gt; tone(739.99, 1.7, 0.21), 120);
+        setTimeout(() =&gt; tone(880.0, 2.2, 0.22), 240);
+      }
+
+      // Rose bloom &amp; verses
+      const verses = [
+        '<span lang="hi-IN">نرجس انتِ الوردة اللي تفتح كل ما يمر اسمكِ على بالي</span>',
+        '<span lang="hi-IN">لو كانت السنة وردة فانتِ العطر اللي يمليها حياة</span>',
+        '<span lang="hi-IN">كل نبضة بقلبي تقول لكِ بداية 2027 أحلى بوجودكِ</span>',
+        '<span lang="hi-IN">أحب تفاصيلكِ الصغيرة اللي تخلي أيامي أهدأ وأجمل</span>',
+        '<span lang="hi-IN">يا أقرب شخص لروحي ويا أجمل أمنية تحققت بعمري</span>',
+        '<span lang="hi-IN">سنة جديدة وياكِ تعني بيت دافي وضحكة ما تروح</span>'
+      ];
+      let vIdx = 0;
+      let roseOpened = false;
+
+      function dropHearts(n = 14) {
+        const layer = el('rose-particles');
+        if (!layer) return;
+        for (let i = 0; i &lt; n; i++) {
+          const d = document.createElement('div');
+          d.className = 'petal-heart';
+          d.style.setProperty('--drift', `${((Math.random() - 0.5) * 260).toFixed(0)}px`);
+          d.style.setProperty('--rise', `${(170 + Math.random() * 180).toFixed(0)}px`);
+          d.style.setProperty('--dur', `${(1.9 + Math.random() * 1.2).toFixed(2)}s`);
+          d.style.setProperty('--scale', (0.7 + Math.random() * 0.7).toFixed(2));
+          d.style.setProperty('--rot', `${((Math.random() - 0.5) * 48).toFixed(0)}deg`);
+          const col = i % 3 === 0 ? '#e9c98b' : '#c92645';
+          d.innerHTML = `&lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;${col}&quot;&gt;&lt;path d=&quot;M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z&quot;/&gt;&lt;/svg&gt;`;
+          layer.appendChild(d);
+          setTimeout(() =&gt; d.remove(), 3200);
+        }
+      }
+
+      function showVerse(next) {
+        vIdx = (next + verses.length) % verses.length;
+        const banner = el('rose-verse-banner');
+        banner?.classList.remove('shown');
+        setTimeout(() =&gt; {
+          if (el('rose-verse-text')) el('rose-verse-text').textContent = verses[vIdx];
+          if (el('rose-verse-num')) el('rose-verse-num').textContent = `${vIdx + 1} / ${verses.length}`;
+          banner?.classList.add('shown');
+        }, 120);
+      }
+
+      function openRose(cycle = true) {
+        roseOpened = true;
+        el('rose-btn')?.classList.add('rose-open');
+        if (cycle) showVerse(vIdx + 1);
+        else el('rose-verse-banner')?.classList.add('shown');
+        dropHearts(14);
+        bloomChime();
+      }
+
+      el('rose-btn')?.addEventListener('click', () =&gt; openRose(roseOpened));
+      el('rose-next-btn')?.addEventListener('click', () =&gt; openRose(true));
+      el('rose-reset-btn')?.addEventListener('click', () =&gt; {
+        el('rose-btn')?.classList.remove('rose-open');
+        el('rose-verse-banner')?.classList.remove('shown');
+        setTimeout(() =&gt; openRose(false), 260);
+      });
+      el('rose-hearts-btn')?.addEventListener('click', () =&gt; { dropHearts(22); bloomChime(); });
+
+      // Photo cards lightbox &amp; upload
+      document.querySelectorAll('.frame-card').forEach((card) =&gt; {
+        const idx = Number(card.getAttribute('data-card'));
+        const openCard = () =&gt; {
+          const img = el(`card-img-${idx}`);
+          const cap = el(`card-cap-${idx}`);
+          if (!img || !el('photo-view')) return;
+          el('photo-view').src = img.src;
+          if (el('photo-caption') &amp;&amp; cap) el('photo-caption').textContent = cap.textContent.trim();
+          el('photo-modal')?.classList.remove('hidden');
+          el('photo-modal')?.classList.add('flex');
+        };
+        card.addEventListener('click', openCard);
+        card.addEventListener('keydown', (e) =&gt; { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCard(); } });
+      });
+
+      const closePhoto = () =&gt; { el('photo-modal')?.classList.add('hidden'); el('photo-modal')?.classList.remove('flex'); };
+      el('photo-close')?.addEventListener('click', closePhoto);
+      el('photo-modal')?.addEventListener('click', (e) =&gt; { if (e.target === el('photo-modal')) closePhoto(); });
+
+      el('card-upload')?.addEventListener('change', (e) =&gt; {
+        const files = Array.from(e.target.files || []);
+        files.slice(0, 3).forEach((f, i) =&gt; {
+          const img = el(`card-img-${i}`);
+          if (img) img.src = URL.createObjectURL(f);
+        });
+      });
+
+      // Letter modal &amp; print
+      const closeModal = () =&gt; { el('letter-modal')?.classList.add('hidden'); el('letter-modal')?.classList.remove('flex'); };
+      el('letter-edit-btn')?.addEventListener('click', () =&gt; {
+        if (el('in-to')) el('in-to').value = (el('letter-to')?.textContent || '<span lang="hi-IN">نرجس</span>').trim();
+        if (el('in-from')) el('in-from').value = (el('letter-from')?.textContent || '<span lang="hi-IN">سجاد</span>').trim();
+        if (el('in-copy')) el('in-copy').value = (el('letter-copy')?.textContent || '').trim();
+        el('letter-modal')?.classList.remove('hidden');
+        el('letter-modal')?.classList.add('flex');
+      });
+      el('modal-close')?.addEventListener('click', closeModal);
+      el('modal-cancel')?.addEventListener('click', closeModal);
+      el('modal-save')?.addEventListener('click', () =&gt; {
+        const to = (el('in-to')?.value || '').trim() || '<span lang="hi-IN">نرجس</span>';
+        const from = (el('in-from')?.value || '').trim() || '<span lang="hi-IN">سجاد</span>';
+        const copy = (el('in-copy')?.value || '').trim();
+        if (el('seal-recipient')) el('seal-recipient').textContent = to;
+        if (el('letter-to')) el('letter-to').textContent = to;
+        if (el('letter-from')) el('letter-from').textContent = from;
+        if (copy &amp;&amp; el('letter-copy')) el('letter-copy').textContent = copy;
+        closeModal();
+      });
+      el('letter-print-btn')?.addEventListener('click', () =&gt; window.print());
+
+      // Wish -&gt; Question -&gt; Golden Ring
+      el('open-wish-btn')?.addEventListener('click', () =&gt; { el('wish-box')?.classList.remove('hidden'); el('wish-input')?.focus(); });
+      el('save-wish-btn')?.addEventListener('click', () =&gt; {
+        const w = (el('wish-input')?.value || '').trim() || '<span lang="hi-IN">أن تبقى أيامنا مليانة حب وطمأنينة</span>';
+        if (el('wish-output')) el('wish-output').textContent = w;
+        el('step-wish')?.classList.add('hidden');
+        el('step-question')?.classList.remove('hidden');
+        bloomChime();
+      });
+
+      function showRing(choice) {
+        el('step-question')?.classList.add('hidden');
+        el('step-ring')?.classList.remove('hidden');
+        if (el('ring-message')) el('ring-message').textContent = `${choice} <span lang="hi-IN">وهذا الخاتم الذهبي إلكِ يا أغلى ما في عمري</span>`;
+        const box = el('ring-box');
+        if (box) { box.classList.remove('ring-reveal'); void box.offsetWidth; box.classList.add('ring-reveal'); }
+        const sparks = el('ring-sparks');
+        if (sparks) {
+          for (let i = 0; i &lt; 20; i++) {
+            const s = document.createElement('span');
+            s.className = 'ring-spark';
+            s.style.setProperty('--sx', `${((Math.random() - 0.5) * 260).toFixed(0)}px`);
+            s.style.setProperty('--sy', `${(90 + Math.random() * 140).toFixed(0)}px`);
+            s.style.setProperty('--dur', `${(1.4 + Math.random() * 1.1).toFixed(2)}s`);
+            sparks.appendChild(s);
+            setTimeout(() =&gt; s.remove(), 2600);
+          }
+        }
+        ringChime();
+      }
+
+      el('ans-yes')?.addEventListener('click', () =&gt; showRing('<span lang="hi-IN">نعم</span>'));
+      el('ans-adore')?.addEventListener('click', () =&gt; showRing('<span lang="hi-IN">أموت عليك</span>'));
+      el('ring-again-btn')?.addEventListener('click', () =&gt; {
+        el('step-ring')?.classList.add('hidden');
+        el('step-question')?.classList.add('hidden');
+        el('step-wish')?.classList.remove('hidden');
+        el('wish-box')?.classList.remove('hidden');
+      });
+
+      // Synced 32s Vinyl &amp; Dock Player
+      const LOOP_SEC = 32;
+      const notes = [293.66, 349.23, 440.0, 523.25, 440.0, 349.23, 329.63, 392.0, 493.88, 440.0, 349.23, 329.63, 261.63, 329.63, 392.0, 440.0];
+      let playing = false;
+      let sec = 0;
+      let timer = null;
+
+      function updateDock() {
+        const s = sec % LOOP_SEC;
+        if (el('dock-fill')) el('dock-fill').style.width = `${(s / LOOP_SEC) * 100}%`;
+        if (el('dock-time')) el('dock-time').textContent = `0:${s &lt; 10 ? '0' : ''}${s} / 0:32`;
+      }
+
+      function syncDisc() {
+        el('vinyl-deck')?.classList.toggle('is-playing', playing);
+        el('disc-btn')?.classList.toggle('disc-spin', playing);
+        el('dock-disc')?.classList.toggle('disc-spin', playing);
+        if (el('disc-toggle-label')) el('disc-toggle-label').textContent = playing ? '<span lang="hi-IN">إيقاف الأسطوانة' : 'تحريك الأسطوانة</span>';
+        el('dock-play-svg')?.classList.toggle('hidden', playing);
+        el('dock-pause-svg')?.classList.toggle('hidden', !playing);
+      }
+
+      function togglePlay() {
+        playing = !playing;
+        syncDisc();
+        clearInterval(timer);
+        if (playing) {
+          ensureCtx();
+          tone(notes[sec % notes.length]);
+          timer = setInterval(() =&gt; {
+            sec = (sec + 1) % LOOP_SEC;
+            tone(notes[sec % notes.length]);
+            updateDock();
+          }, 1000);
+        }
+      }
+
+      el('disc-btn')?.addEventListener('click', togglePlay);
+      el('disc-toggle-btn')?.addEventListener('click', togglePlay);
+      el('dock-play')?.addEventListener('click', togglePlay);
+      el('open-gift-btn')?.addEventListener('click', () =&gt; {
+        el('countdown-section')?.scrollIntoView({ behavior: 'smooth' });
+        if (!playing) togglePlay();
+      });
+
+      el('dock-track')?.addEventListener('click', (e) =&gt; {
+        const r = el('dock-track').getBoundingClientRect();
+        if (!r.width) return;
+        const ratio = Math.max(0, Math.min(1, (r.right - e.clientX) / r.width));
+        sec = Math.floor(ratio * LOOP_SEC) % LOOP_SEC;
+        updateDock();
+      });
+
+      // Ambient candlelight dust
+      const canvas = el('candle-canvas');
+      const dctx = canvas?.getContext('2d');
+      let dust = [];
+      function initDust() {
+        if (!canvas) return;
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        dust = Array.from({ length: 28 }, () =&gt; ({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 12 + 4,
+          vy: -(Math.random() * 0.22 + 0.06),
+          vx: (Math.random() - 0.5) * 0.14,
+          a: Math.random() * 0.09 + 0.03
+        }));
+      }
+      function drawDust() {
+        if (!canvas || !dctx) return;
+        dctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (const p of dust) {
+          p.x += p.vx; p.y += p.vy;
+          if (p.y &lt; -30) { p.y = canvas.height + 30; p.x = Math.random() * canvas.width; }
+          const g = dctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r);
+          g.addColorStop(0, `rgba(233, 201, 139, ${p.a})`);
+          g.addColorStop(1, 'rgba(233, 201, 139, 0)');
+          dctx.fillStyle = g;
+          dctx.beginPath();
+          dctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          dctx.fill();
+        }
+        requestAnimationFrame(drawDust);
+      }
+
+      window.addEventListener('resize', initDust);
+      window.onload = function () {
+        initDust();
+        drawDust();
+        tick();
+        updateDock();
+        setInterval(tick, 1000);
+        el('rose-verse-banner')?.classList.add('shown');
+      };
+    })();
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
